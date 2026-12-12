@@ -1,17 +1,13 @@
-<h1 align="center">Adyaraka Banyu Langit</h1>
+# hey, i’m raka! i study cs at nycu and build stuff
 
-<p align="center">
-  Computer science student at National Yang Ming Chiao Tung University (NYCU).
-</p>
+[![adyaraka.me portfolio](https://img.shields.io/badge/adyaraka.me-portfolio-ff692d?style=flat-square&labelColor=30363d)](https://adyaraka.me/)
 
-<p align="center">
-  <a href="https://adyaraka.me/">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/adyaraka/">LinkedIn</a> ·
-  <a href="https://scholar.google.com/citations?user=zilYnvgAAAAJ&amp;hl=en">Google Scholar</a>
-</p>
+i’m Adyaraka Banyu Langit, an open-source contributor at National Yang Ming Chiao Tung University.
 
-## Selected work
+i made [noted](https://github.com/noted-skill/noted) to turn notes and worked solutions into PDFs in your own handwriting.
 
-- [noted](https://github.com/noted-skill/noted) uses a handwriting sample to turn notes and worked solutions into handwritten PDFs.
-- [ODIN](https://github.com/valleysonata/ODIN-Optical-Dual-Spectrum-Intelligence-Node) is an experimental Raspberry Pi imaging system that captures RGB and near-infrared views.
-- [Coffee shop waste research](https://adyaraka.me/research/coffee-shop-operational-waste) analyzes 13 months of daily records from a coffee shop in Jakarta.
+i worked on [ODIN](https://github.com/valleysonata/ODIN-Optical-Dual-Spectrum-Intelligence-Node), an experimental Raspberry Pi system for RGB and near-infrared imaging.
+
+i also [studied 13 months of waste records](https://adyaraka.me/research/coffee-shop-operational-waste) from a coffee shop in Jakarta.
+
+[LinkedIn](https://www.linkedin.com/in/adyaraka/) · [Google Scholar](https://scholar.google.com/citations?user=zilYnvgAAAAJ&hl=en)
