@@ -1,8 +1,6 @@
-# hey, i’m raka! i study cs at nycu and build stuff
+# hey, i’m raka! i’m a student and open-source contributor
 
 [![adyaraka.me portfolio](https://img.shields.io/badge/adyaraka.me-portfolio-ff692d?style=flat-square&labelColor=30363d)](https://adyaraka.me/)
-
-i’m Adyaraka Banyu Langit, an open-source contributor at National Yang Ming Chiao Tung University.
 
 i made [noted](https://github.com/noted-skill/noted) to turn notes and worked solutions into PDFs in your own handwriting.
 
