@@ -1,10 +1,12 @@
-# hey, i’m raka! i’m a student and open-source contributor
+# hey, i’m raka! i study cs at nycu and build stuff
 
 [![adyaraka.me portfolio](https://img.shields.io/badge/adyaraka.me-portfolio-ff692d?style=flat-square&labelColor=30363d)](https://adyaraka.me/)
 
+i’m a student and open-source contributor.
+
 i made [noted](https://github.com/noted-skill/noted) to turn notes and worked solutions into PDFs in your own handwriting.
 
-i worked on [ODIN](https://github.com/valleysonata/ODIN-Optical-Dual-Spectrum-Intelligence-Node), an experimental Raspberry Pi system for RGB and near-infrared imaging.
+i worked on [ODIN](https://github.com/valleysonata/ODIN-Optical-Dual-Spectrum-Intelligence-Node) with my friends. it’s an experimental Raspberry Pi system for RGB and near-infrared imaging.
 
 i also [studied 13 months of waste records](https://adyaraka.me/research/coffee-shop-operational-waste) from a coffee shop in Jakarta.
 
