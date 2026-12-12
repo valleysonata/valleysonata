@@ -10,8 +10,6 @@
   <a href="https://scholar.google.com/citations?user=zilYnvgAAAAJ&amp;hl=en">Google Scholar</a>
 </p>
 
-<img src="assets/divider.svg" alt="" width="100%" height="3">
-
 ## Selected work
 
 - [noted](https://github.com/noted-skill/noted) uses a handwriting sample to turn notes and worked solutions into handwritten PDFs.
