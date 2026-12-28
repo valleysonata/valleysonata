@@ -8,6 +8,6 @@ i made [noted](https://github.com/noted-skill/noted) to turn notes and worked so
 
 i worked on [ODIN](https://github.com/valleysonata/ODIN-Optical-Dual-Spectrum-Intelligence-Node) with my friends. it’s an experimental Raspberry Pi system for RGB and near-infrared imaging.
 
-i also [studied 13 months of waste records](https://adyaraka.me/research/coffee-shop-operational-waste) from a coffee shop in Jakarta.
+i also [studied 13 months of waste records](https://adyaraka.me/research/coffee-shop-operational-waste) from a coffee shop in Jakarta. 
 
 [LinkedIn](https://www.linkedin.com/in/adyaraka/) · [Google Scholar](https://scholar.google.com/citations?user=zilYnvgAAAAJ&hl=en)
