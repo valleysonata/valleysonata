@@ -1,13 +1,29 @@
 # Hi, I'm Raka
+I'm Raka, a freshman  at NYCU, currently contributing to open source as a side.
 
-Student at NYCU and open-source contributor.
+I'm familiar with:
+* Python
+* C/C++
+* JS/TS
 
-i made [noted](https://github.com/noted-skill/noted) to turn notes and worked solutions into PDFs in your own handwriting.
+The technologies I've worked with are:
+* React
+* NextJS
+* Git
 
-i worked on [ODIN](https://github.com/valleysonata/ODIN-Optical-Dual-Spectrum-Intelligence-Node) with my friends. it’s an experimental Raspberry Pi system for RGB and near-infrared imaging.
+I'm currently learning:
+* Data structures and algorithms
+* Full-stack development
+* Linux
 
-i also [studied 13 months of waste records](https://adyaraka.me/research/coffee-shop-operational-waste) from a coffee shop in Jakarta. 
+In the future, I want to learn:
+* AI / ML
+* Quantitative development
+* Systems programming
+* Making my own OS
 
+# Reach out to me
+Check out my website [here](https://adyaraka.me)
 
 [![Discord Presence](https://lanyard.cnrad.dev/api/1126195696115130408)](https://discord.com/users/1126195696115130408)
 
