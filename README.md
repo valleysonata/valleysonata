@@ -9,3 +9,5 @@ i worked on [ODIN](https://github.com/valleysonata/ODIN-Optical-Dual-Spectrum-In
 i also [studied 13 months of waste records](https://adyaraka.me/research/coffee-shop-operational-waste) from a coffee shop in Jakarta. 
 
 
+[![Discord Presence](https://lanyard.cnrad.dev/api/1126195696115130408)](https://discord.com/users/1126195696115130408)
+
